@@ -1,20 +1,15 @@
-# Homebrew tap for acog
+# Tessarac Homebrew tap
 
-[`acog`](https://github.com/Tessarac-LLC/acog-cli) gives your tools short-lived
-credentials for the ACOG gateway, so nothing on your machine holds a long-lived API
-key.
+Homebrew casks for Tessarac command-line tools.
 
-```bash
-brew install tessarac-llc/acog/acog
-acog --version
-```
+| Tool | Install |
+|---|---|
+| [`acog`](https://github.com/Tessarac-LLC/acog-cli): short-lived credentials for the ACOG gateway | `brew install --cask tessarac-llc/tap/acog` |
 
-The cask in `Casks/acog.rb` installs the macOS binaries. It is written by the
-`acog-cli` release workflow on every `vX.Y.Z` release; do not edit it by hand.
-Pre-releases are not published here. On Linux, install the `.deb` or `.rpm` from the
-[acog releases](https://github.com/Tessarac-LLC/acog-cli/releases).
+The casks in `Casks/` install macOS binaries. Each is written by its tool's release
+workflow on every full release; do not edit them by hand. Pre-releases are not
+published here. On Linux, install a tool's `.deb` or `.rpm` from its releases page.
 
-Every release file is signed; see "Verifying a release" in the
-[acog README](https://github.com/Tessarac-LLC/acog-cli#verifying-a-release).
+Every release file is signed; see each tool's README ("Verifying a release").
 
 Licensed under the Apache License 2.0 (see `LICENSE`).
